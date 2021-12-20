@@ -16,4 +16,4 @@
 ## Enlaces de interés
 * [repositorio de código](https://github.com/egc-veleta-g3/decide)
 * [diario del equipo](https://github.com/egc-veleta/decide/wiki/Diario-del-Equipo-3)
-* [despliegue en heroku](https://egc-veleta-g3.herokuapp.com/)
+* [despliegue en heroku](https://egc-veleta-decide-g3.herokuapp.com/)
