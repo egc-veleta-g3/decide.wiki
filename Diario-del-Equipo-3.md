@@ -39,7 +39,7 @@
 ### ACTA 2021-05
 * Asistentes:  Francisco Javier Beltrán, Pablo Colmenero, José María López, Guillermo López, Javier Hidalgo, Ignacio José Rodríguez 
 * Acuerdos tomados:
-  * Acuerdo 2021-05-01: Se ha acordado realizar una reunión con el grupo 1 para acordar como reliazar el Dashboard
+  * Acuerdo 2021-05-01: Se ha acordado realizar una reunión con el grupo 1 para acordar como realizar el Dashboard
 ### ACTA 2021-06
 * Asistentes:  Francisco Javier Beltrán, Pablo Colmenero, José María López, Guillermo López, Javier Hidalgo, Ignacio José Rodríguez 
 * Acuerdos tomados:
