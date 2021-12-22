@@ -43,5 +43,5 @@
 ### ACTA 2021-06
 * Asistentes:  Francisco Javier Beltrán, Pablo Colmenero, José María López, Guillermo López, Javier Hidalgo, Ignacio José Rodríguez 
 * Acuerdos tomados:
-  * Acuerdo 2021-06-01: Realizamos algunos cambios en la rama configuración para la correcta integración, y finalmente, subimos todos los cambios a master y revisamos que el despliegue en heroku es correcto.
-  * Acuerdo 2021-06-03: Se reorganiza las tareas que van a realizar cada miembro del grupo.
+  * Acuerdo 2021-06-01: Realizamos algunos cambios en la rama configuración para la correcta integración, y finalmente, subimos todos los cambios a master y revisamos que el despliegue. Dio fallos en la subida del report a codacy
+ * Acuerdo 2021-06-03: Se reorganiza las tareas que van a realizar cada miembro del grupo.
